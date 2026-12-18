@@ -6,7 +6,7 @@
 set -e
 
 # ---------- 默认配置 ----------
-HYSTERIA_VERSION="v2.6.5"
+HYSTERIA_VERSION="v2.14.1"
 DEFAULT_PORT=3035         # 自适应端口
 AUTH_PASSWORD="b_fyouxjp_llwf_loveyoukwoli_alfs"   # 建议修改为复杂密码
 CERT_FILE="cert.pem"
